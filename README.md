@@ -26,7 +26,6 @@ Estudio Ingeniería de Sistemas y Computación y hago mis prácticas como desarr
 <p align="center">
   <img src="https://img.shields.io/badge/Moodle-0d1117?style=for-the-badge&logo=moodle&logoColor=F98012" />
   <img src="https://img.shields.io/badge/Docker_Compose-0d1117?style=for-the-badge&logo=docker&logoColor=00f5ff" />
-  <img src="https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" />
   <img src="https://img.shields.io/badge/Borg_Backup-0d1117?style=for-the-badge&logo=databricks&logoColor=a855f7" />
   <img src="https://img.shields.io/badge/Jira-0d1117?style=for-the-badge&logo=jira&logoColor=0052CC" />
   <img src="https://img.shields.io/badge/Confluence-0d1117?style=for-the-badge&logo=confluence&logoColor=2684FF" />
