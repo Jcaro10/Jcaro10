@@ -43,3 +43,9 @@ Certificado en **AWS Academy Cloud Foundations**. Inglés **B2**.
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jcaro10/Jcaro10/output/github-snake.svg" />
   <img alt="Gráfica de contribuciones recorrida por una serpiente" src="https://raw.githubusercontent.com/Jcaro10/Jcaro10/output/github-snake.svg" />
 </picture>
+
+### Contacto
+
+<p align="center">
+  <a href="mailto:jcarosimanca@gmail.com"><img src="https://img.shields.io/badge/jcarosimanca@gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Correo: jcarosimanca@gmail.com" /></a>
+</p>
