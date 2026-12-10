@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="1280" height="560" role="img" aria-labelledby="t d">
+<title id="t">Juan David Caro, desarrollador de software junior</title>
+<desc id="d">Plano de la plataforma educativa que llevé a producción: túnel Cloudflare, Nginx, Moodle con PHP-FPM, PostgreSQL y Redis en un servidor Ubuntu con Docker Compose; despliegue desde GitHub Actions con un runner self-hosted; copias nocturnas con Borg y alertas por cron.</desc>
+<style>
+__FONTS__
+.bg{fill:#17406B}
+.fr{fill:none;stroke:#E9F0F5}
+.bx{fill:#17406B;stroke:#E9F0F5;stroke-width:1.5}
+.bd{fill:none;stroke:#8FB4D3;stroke-width:1.2;stroke-dasharray:8 6}
+.h{font-family:BarlowSC;font-weight:600;font-size:20px;fill:#E9F0F5}
+.s{font-family:Barlow;font-weight:400;font-size:15px;fill:#8FB4D3}
+.l{font-family:Barlow;font-weight:500;font-size:15px;fill:#E9F0F5}
+.la{font-family:Barlow;font-weight:500;font-size:15px;fill:#F5C84B}
+.ln,.hd{fill:none;stroke:#E9F0F5;stroke-width:1.5}
+.acc{stroke:#F5C84B;stroke-width:2}
+.name{font-family:BarlowSC;font-weight:600;font-size:46px;fill:#E9F0F5}
+.role{font-family:Barlow;font-weight:400;font-size:17px;fill:#E9F0F5}
+.k{font-family:Barlow;font-weight:400;font-size:14px;fill:#8FB4D3}
+.v{font-family:Barlow;font-weight:500;font-size:16px;fill:#E9F0F5}
+.flow{stroke-dasharray:7 5;animation:flow .9s linear 1.2s 5}
+@keyframes flow{to{stroke-dashoffset:-12}}
+@media (prefers-reduced-motion:reduce){.flow{animation:none}}
+</style>
+<defs>
+<pattern id="g1" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#E9F0F5" stroke-opacity=".06"/></pattern>
+<pattern id="g2" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#E9F0F5" stroke-opacity=".13"/></pattern>
+</defs>
+
+<rect class="bg" width="1280" height="560"/>
+<rect width="1280" height="560" fill="url(#g1)"/>
+<rect width="1280" height="560" fill="url(#g2)"/>
+<rect class="fr" x="20" y="20" width="1240" height="520" stroke-width="1.5"/>
+<rect class="fr" x="28" y="28" width="1224" height="504" stroke-width=".6"/>
+
+<!-- límite del servidor -->
+<rect class="bd" x="360" y="70" width="520" height="300"/>
+<text class="s" x="374" y="94">servidor Ubuntu con Docker Compose</text>
+<text class="s" x="866" y="358" text-anchor="end">staging y producción</text>
+
+<!-- usuarios -->
+<circle cx="80" cy="124" r="9" class="fr" stroke-width="1.5"/>
+<path d="M62 152a18 16 0 0 1 36 0" class="fr" stroke-width="1.5"/>
+<text class="s" x="80" y="176" text-anchor="middle">usuarios</text>
+
+<!-- ruta de una petición -->
+<rect class="bx" x="140" y="110" width="160" height="56"/>
+<text class="h" x="220" y="144" text-anchor="middle">túnel Cloudflare</text>
+<rect class="bx" x="390" y="110" width="160" height="56"/>
+<text class="h" x="470" y="144" text-anchor="middle">Nginx</text>
+<rect class="bx" x="610" y="110" width="230" height="56"/>
+<text class="h" x="725" y="136" text-anchor="middle">Moodle 5.3</text>
+<text class="s" x="725" y="156" text-anchor="middle">PHP-FPM 8.4</text>
+<rect class="bx" x="610" y="240" width="130" height="56"/>
+<text class="h" x="675" y="274" text-anchor="middle">PostgreSQL 17</text>
+<rect class="bx" x="760" y="240" width="80" height="56"/>
+<text class="h" x="800" y="274" text-anchor="middle">Redis</text>
+
+<!-- operación -->
+<rect class="bx" x="950" y="110" width="160" height="56"/>
+<text class="h" x="1030" y="136" text-anchor="middle">alertas</text>
+<text class="s" x="1030" y="156" text-anchor="middle">al chat del equipo</text>
+<rect class="bx" x="950" y="240" width="160" height="56"/>
+<text class="h" x="1030" y="266" text-anchor="middle">Borg</text>
+<text class="s" x="1030" y="286" text-anchor="middle">copia diaria cifrada</text>
+
+<!-- entrega -->
+<rect class="bx" x="140" y="410" width="160" height="56"/>
+<text class="h" x="220" y="436" text-anchor="middle">GitHub</text>
+<text class="s" x="220" y="456" text-anchor="middle">ramas staging y main</text>
+<rect class="bx" x="390" y="410" width="160" height="56"/>
+<text class="h" x="470" y="436" text-anchor="middle">GitHub Actions</text>
+<text class="s" x="470" y="456" text-anchor="middle">con vuelta atrás</text>
+<rect class="bx" x="610" y="410" width="180" height="56"/>
+<text class="h" x="700" y="444" text-anchor="middle">runner self-hosted</text>
+
+<!-- conexiones; la ruta de despliegue (amarilla) lleva el único movimiento -->
+<path class="ln" d="M100 138H140"/>
+<path class="hd" d="M132 133L140 138L132 143"/>
+<path class="ln" d="M300 138H390"/>
+<path class="hd" d="M382 133L390 138L382 143"/>
+<text class="l" x="330" y="128" text-anchor="middle">HTTPS</text>
+<path class="ln" d="M550 138H610"/>
+<path class="hd" d="M602 133L610 138L602 143"/>
+<text class="l" x="580" y="128" text-anchor="middle">FastCGI</text>
+<path class="ln" d="M675 166V240"/>
+<path class="hd" d="M670 232L675 240L680 232"/>
+<text class="l" x="684" y="208">SQL</text>
+<path class="ln" d="M800 166V240"/>
+<path class="hd" d="M795 232L800 240L805 232"/>
+<text class="l" x="809" y="208">caché</text>
+<path class="ln" d="M840 138H950"/>
+<path class="hd" d="M942 133L950 138L942 143"/>
+<text class="l" x="915" y="128" text-anchor="middle">cron</text>
+<path class="ln" d="M675 296V330H1030V296"/>
+<path class="hd" d="M1025 304L1030 296L1035 304"/>
+<text class="l" x="960" y="352" text-anchor="middle">copia nocturna</text>
+
+<path class="ln acc flow" d="M300 438H390"/>
+<path class="hd acc" d="M382 433L390 438L382 443"/>
+<text class="la" x="345" y="428" text-anchor="middle">push</text>
+<path class="ln acc flow" d="M550 438H610"/>
+<path class="hd acc" d="M602 433L610 438L602 443"/>
+<path class="ln acc flow" d="M700 410V370"/>
+<path class="hd acc" d="M695 378L700 370L705 378"/>
+<text class="la" x="709" y="396">despliega</text>
+
+<!-- cajetín -->
+<rect class="bx" x="872" y="392" width="380" height="140"/>
+<path class="fr" stroke-width="1" d="M872 476H1252M1150 476V532"/>
+<text class="name" x="890" y="438">Juan David Caro</text>
+<text class="role" x="890" y="463">Desarrollador de software junior</text>
+<text class="k" x="890" y="496">plano</text>
+<text class="v" x="890" y="519">Plataforma educativa en producción</text>
+<text class="k" x="1166" y="496">revisión</text>
+<text class="v" x="1166" y="519">dic. 2026</text>
+</svg>
