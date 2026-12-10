@@ -13,12 +13,11 @@ LINES = [
     ("cmd", "whoami"),
     ("out", "Juan David Caro, desarrollador de software junior"),
     ("cmd", "cat sobre-mi.txt"),
-    ("out", "Estudiante de Ingeniería de Sistemas y Computación, noveno semestre."),
+    ("out", "Estudiante de Ingeniería de Sistemas y Computación."),
     ("out", "Frontend con Angular, backend con Python y servidores con Docker."),
-    ("cmd", "git log --oneline -3"),
+    ("cmd", "git log --oneline -2"),
     ("log", ("a1c9f2e", "Plataforma Moodle en producción con CI/CD y copias Borg")),
     ("log", ("7d40b18", "ERP web con Angular y Supabase, como freelance")),
-    ("log", ("3e8c5aa", "API en FastAPI sobre un portal antiguo en ASP.NET")),
     ("end", ""),
 ]
 

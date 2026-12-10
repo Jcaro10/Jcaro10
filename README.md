@@ -6,7 +6,7 @@
   <img src="https://komarev.com/ghpvc/?username=Jcaro10&label=Visitas&color=7c3aed&style=for-the-badge" alt="Visitas al perfil" />
 </p>
 
-Estudio Ingeniería de Sistemas y Computación (noveno semestre) y hago mis prácticas como desarrollador. Me interesa todo el camino de una aplicación: la interfaz, la base de datos y el servidor donde corre.
+Estudio Ingeniería de Sistemas y Computación y hago mis prácticas como desarrollador. Me interesa todo el camino de una aplicación: la interfaz, la base de datos y el servidor donde corre.
 
 ### En qué he trabajado
 
@@ -14,13 +14,11 @@ Estudio Ingeniería de Sistemas y Computación (noveno semestre) y hago mis prá
 
 **Sistema ERP web, freelance, dic. 2024 – ene. 2026.** Aplicación de gestión para una empresa que fabrica productos en acrílico, MDF y vinilo, desarrollada en equipo. Hice los módulos de pedidos (cotización, orden y facturación interna, con IVA según el rol del usuario), facturación con plazos y avisos de vencimiento, y egresos con abonos parciales y cálculo de deuda. Angular, TypeScript y Supabase con políticas RLS en PostgreSQL. [Ver repositorio](https://github.com/BRKN0/LCDA-APP).
 
-**Herramientas en Python.** Una API con FastAPI que lee un portal web antiguo en ASP.NET y devuelve los datos en JSON, y una app en Streamlit para enviar campañas de correo con un adjunto distinto por destinatario.
-
 ### Con qué trabajo
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=angular,ts,html,css,sass&theme=dark" alt="Frontend" /><br/>
-  <img src="https://skillicons.dev/icons?i=py,fastapi,php,postgres,supabase,redis&theme=dark" alt="Backend y datos" /><br/>
+  <img src="https://skillicons.dev/icons?i=py,php,postgres,supabase,redis&theme=dark" alt="Backend y datos" /><br/>
   <img src="https://skillicons.dev/icons?i=docker,linux,ubuntu,nginx,cloudflare,aws,bash,powershell&theme=dark" alt="Infraestructura" /><br/>
   <img src="https://skillicons.dev/icons?i=git,github,githubactions&theme=dark" alt="CI/CD" />
 </p>
